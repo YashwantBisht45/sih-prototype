@@ -32,7 +32,7 @@ export default function App(){
   return (
     <div className={clsx('min-h-screen p-4', theme === 'dark' ? '' : '')}>
       <header className="flex items-center justify-between mb-4">
-        <h1 className="text-2xl font-bold text-ecoGreen">🌍 Gamified Environmental Education</h1>
+        <h1 className="text-2xl font-bold text-ecoGreen">🌍 GenEco</h1>
         <div className="flex items-center gap-3">
           <label className="flex items-center gap-2 text-sm">
             <span className="hidden sm:inline">Theme</span>
